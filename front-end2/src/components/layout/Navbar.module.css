@@ -1,0 +1,242 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.25rem 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 1px solid #222;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.brandSection {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.05em;
+}
+
+.logoIcon {
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.logoText {
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 1.125rem;
+    letter-spacing: 0.15em;
+}
+
+.typeToggle {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8125rem;
+    color: #666;
+    margin-left: 1rem;
+}
+
+.toggleBtn {
+    background: none;
+    border: none;
+    color: #666;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    padding: 0;
+}
+
+.toggleBtn.active {
+    color: #fff;
+    font-weight: 600;
+}
+
+.toggleBtn:hover {
+    color: #fff;
+}
+
+.divider {
+    color: #333;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.link, .navBtn {
+    color: #999;
+    font-weight: 400;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: color 0.2s;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-family: inherit;
+}
+
+.link:hover, .navBtn:hover {
+    color: #fff;
+}
+
+.activeLink {
+    color: #fff;
+    font-weight: 900;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.loginBtn {
+    background: transparent !important;
+    border: 1px solid #333 !important;
+    color: #fff !important;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.loginBtn:hover {
+    background: #111 !important;
+    border-color: #666 !important;
+}
+
+.openAccountBtn {
+    background: #fff !important;
+    border: 1px solid #fff !important;
+    color: #000 !important;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.openAccountBtn:hover {
+    background: #e5e5e5 !important;
+    border-color: #e5e5e5 !important;
+}
+
+.mobileToggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.mobileActions {
+  display: none;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdownContent {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding-top: 1rem;
+    display: none;
+    background: #000;
+    border: 1px solid #333;
+    flex-direction: column;
+    width: 200px;
+    padding: 0.5rem 0;
+    border-radius: 4px;
+}
+
+.dropdown:hover .dropdownContent {
+    display: flex;
+}
+
+.dropdownContent a {
+    color: #999;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s, background 0.2s;
+}
+
+.dropdownContent a:hover {
+    color: #fff;
+    background: #111;
+}
+
+@media (max-width: 968px) {
+  .navLinks, .typeToggle, .loginBtn, .openAccountBtn {
+    display: none;
+  }
+  
+  .mobileToggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+  
+  .showMenu {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: #000;
+      padding: 2rem;
+      border-bottom: 1px solid #222;
+      align-items: flex-start;
+  }
+  
+  .mobileActions {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 1rem;
+      margin-top: 2rem;
+  }
+  
+  .loginBtnMobile, .openAccountBtnMobile {
+      width: 100%;
+      text-align: center;
+      justify-content: center;
+  }
+}
