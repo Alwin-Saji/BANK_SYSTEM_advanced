@@ -604,3 +604,26 @@
 2026-02-25 00:07:55,970 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 00:07:55] "OPTIONS /api/auth/refresh HTTP/1.1" 200 -
 2026-02-25 00:07:56,238 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 00:07:56] "POST /api/auth/refresh HTTP/1.1" 200 -
 2026-02-25 00:07:56,304 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 00:07:56] "GET /api/user/dashboard/5db72167-5281-47fe-addf-1950a7722359 HTTP/1.1" 200 -
+2026-02-25 09:11:21,552 - __main__ - INFO - Starting Banking System API on port 5000 (debug=True)
+2026-02-25 09:11:21,592 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.60.14.176:5000
+2026-02-25 09:11:21,592 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 09:11:21,597 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 09:11:22,114 - __main__ - INFO - Starting Banking System API on port 5000 (debug=True)
+2026-02-25 09:11:22,118 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 09:11:22,135 - werkzeug - INFO -  * Debugger PIN: 402-285-513
+2026-02-25 16:08:34,558 - __main__ - INFO - Starting Banking System API on port 5000 (debug=True)
+2026-02-25 16:08:34,611 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://127.0.0.1:5000
+2026-02-25 16:08:34,611 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 16:08:34,616 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 16:08:35,333 - __main__ - INFO - Starting Banking System API on port 5000 (debug=True)
+2026-02-25 16:08:35,354 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 16:08:35,365 - werkzeug - INFO -  * Debugger PIN: 119-861-286
+2026-02-25 16:08:42,678 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 16:08:42] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-02-25 16:08:43,327 - __main__ - INFO - Successful login: test@101.com
+2026-02-25 16:08:43,327 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 16:08:43] "POST /api/auth/login HTTP/1.1" 200 -
